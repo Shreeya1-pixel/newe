@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETWORK - Student Networking Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <span class="logo-main">NETWORK</span>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#vision" class="nav-link">Vision</a>
+                <a href="#features" class="nav-link">Services</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="header-join-button">Join Now</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-background-animation">
+            <div class="floating-circle circle-1"></div>
+            <div class="floating-circle circle-2"></div>
+            <div class="floating-circle circle-3"></div>
+            <div class="floating-circle circle-4"></div>
+            <div class="floating-circle circle-5"></div>
+            <div class="floating-circle circle-6"></div>
+            <div class="floating-circle header-color circle-7"></div>
+            <div class="floating-circle header-color circle-8"></div>
+            <!-- <div class="floating-circle header-color circle-9"></div> -->
+            <div class="floating-circle header-color circle-10"></div>
+            <div class="floating-circle header-color circle-11"></div>
+            <div class="floating-circle header-color circle-12"></div>
+            <div class="floating-circle circle-13"></div>
+            <div class="floating-circle circle-14"></div>
+            <div class="floating-circle header-color circle-15"></div>
+            <!-- <div class="floating-circle header-color circle-16"></div> -->
+            <div class="floating-circle circle-17"></div>
+            <div class="floating-circle header-color circle-18"></div>
+            <div class="floating-circle circle-19"></div>
+            <div class="floating-circle header-color circle-20"></div>
+            <div class="floating-circle burgundy circle-21"></div>
+            <div class="floating-circle burgundy circle-22"></div>
+            <!-- <div class="floating-circle burgundy circle-23"></div> -->
+            <div class="floating-circle burgundy circle-24"></div>
+            <div class="floating-circle burgundy circle-25"></div>
+            <!-- <div class="floating-circle burgundy circle-26"></div> -->
+        </div>
+        <div class="hero-container">
+            <h1 class="hero-title">NETWORK</h1>
+            <p class="hero-tagline">To make meaningful networking accessible for every student, everywhere.</p>
+            <button id="joinCommunityButton" class="hero-cta-button">Join Community</button>
+        </div>
+    </section>
+
+    <!-- Join Community Section -->
+    <section class="join-community-section">
+        <div class="join-community-container">
+            <div id="joinCommunityFormWrapper" class="join-community-form-wrapper" style="display: none;">
+                <p class="join-community-subtitle">Enter your email to get started and be part of the network</p>
+                <form id="joinCommunityForm" class="join-community-form">
+                    <div class="join-form-group">
+                        <input 
+                            type="email" 
+                            id="joinEmailInput" 
+                            class="join-email-input" 
+                            placeholder="your.email@example.com" 
+                            required
+                            autocomplete="email"
+                        >
+                        <button type="submit" class="join-submit-button">
+                            <span class="join-button-text">Submit</span>
+                            <span class="join-button-loader" style="display: none;">⏳</span>
+                        </button>
+                    </div>
+                    <div class="join-form-message" id="joinFormMessage"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="features-background-animation">
+            <div class="floating-circle circle-f1"></div>
+            <div class="floating-circle circle-f2"></div>
+            <div class="floating-circle circle-f3"></div>
+            <div class="floating-circle circle-f4"></div>
+            <div class="floating-circle burgundy circle-f5"></div>
+            <div class="floating-circle burgundy circle-f6"></div>
+            <div class="floating-circle header-color circle-f7"></div>
+            <div class="floating-circle header-color circle-f8"></div>
+            <div class="floating-circle circle-f9"></div>
+            <div class="floating-circle circle-f10"></div>
+            <div class="floating-circle burgundy circle-f11"></div>
+            <div class="floating-circle header-color circle-f12"></div>
+            <div class="floating-circle circle-f13"></div>
+            <div class="floating-circle burgundy circle-f14"></div>
+        </div>
+        <div class="features-wrapper">
+            <h2 class="features-section-title">Why Join NETWORK and why now!</h2>
+            <p class="features-section-subtitle">NETWORK is all about supporting students in six important areas: Events, Collaboration, Profiles, Startups, Campuses, and Industry connections.</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon icon-1">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#F5F1E8"/>
+                            <rect x="30" y="35" width="15" height="12" rx="2" fill="#800020" opacity="0.8"/>
+                            <rect x="48" y="35" width="15" height="12" rx="2" fill="#800020" opacity="0.8"/>
+                            <rect x="30" y="50" width="15" height="12" rx="2" fill="#800020" opacity="0.8"/>
+                            <rect x="48" y="50" width="15" height="12" rx="2" fill="#800020" opacity="0.8"/>
+                            <circle cx="37" cy="41" r="2" fill="#800020"/>
+                            <circle cx="55" cy="41" r="2" fill="#800020"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Event Hub (Across All Campuses)</h3>
+                    <p class="feature-description">Never miss an opportunity again. Get every club event, workshop, hackathon, or competition in one clean, real-time calendar synced across your entire university network.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon icon-2">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#F5F1E8"/>
+                            <circle cx="35" cy="40" r="7" fill="#800020"/>
+                            <circle cx="65" cy="40" r="7" fill="#800020"/>
+                            <circle cx="50" cy="60" r="7" fill="#800020"/>
+                            <path d="M35 40 L50 50 L65 40" stroke="#800020" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M50 50 L50 60" stroke="#800020" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M35 40 L50 60" stroke="#800020" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+                            <path d="M65 40 L50 60" stroke="#800020" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Smart Collaboration Finder</h3>
+                    <p class="feature-description">Find the right teammates instantly. Match with students based on skills, interests, and project goals — from hackathons to startups.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon icon-3">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#F5F1E8"/>
+                            <rect x="30" y="25" width="40" height="50" rx="5" fill="#800020" opacity="0.15"/>
+                            <path d="M40 35 L60 35 M40 45 L60 45 M40 55 L55 55" stroke="#800020" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="50" cy="30" r="6" fill="#800020"/>
+                            <rect x="40" y="60" width="20" height="8" rx="2" fill="#800020" opacity="0.6"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Dynamic Student Profiles</h3>
+                    <p class="feature-description">Go beyond the traditional CV. Showcase projects, achievements, interests, prototypes, and even startup ideas — all in one place.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon icon-4">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#F5F1E8"/>
+                            <path d="M30 50 Q50 30 70 50 Q50 70 30 50" fill="#800020" opacity="0.25"/>
+                            <circle cx="50" cy="50" r="7" fill="#800020"/>
+                            <path d="M50 30 L50 20 M50 70 L50 80 M30 50 L20 50 M70 50 L80 50" stroke="#800020" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="50" cy="30" r="3" fill="#800020"/>
+                            <circle cx="50" cy="70" r="3" fill="#800020"/>
+                            <circle cx="30" cy="50" r="3" fill="#800020"/>
+                            <circle cx="70" cy="50" r="3" fill="#800020"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Startup & Idea Launchpad</h3>
+                    <p class="feature-description">Share your startup ideas, post prototypes, collect user feedback, and build with peers. A digital space where early ideas grow into real ventures.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon icon-5">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#F5F1E8"/>
+                            <circle cx="30" cy="35" r="6" fill="#800020"/>
+                            <circle cx="70" cy="35" r="6" fill="#800020"/>
+                            <circle cx="30" cy="65" r="6" fill="#800020"/>
+                            <circle cx="70" cy="65" r="6" fill="#800020"/>
+                            <circle cx="50" cy="50" r="6" fill="#800020"/>
+                            <path d="M30 35 L50 50 L70 35 M30 65 L50 50 L70 65 M30 35 L30 65 M70 35 L70 65" stroke="#800020" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Connected Campuses</h3>
+                    <p class="feature-description">Network isn't one campus — it's an ecosystem. BITS Dubai, Pilani, Goa, Hyderabad and expanding to IITs, Manipal, and major universities worldwide.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon icon-6">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#F5F1E8"/>
+                            <rect x="35" y="40" width="30" height="20" rx="2" fill="#800020" opacity="0.2"/>
+                            <path d="M40 45 L55 45 M40 50 L60 50 M40 55 L50 55" stroke="#800020" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="65" cy="35" r="5" fill="#800020"/>
+                            <path d="M63 33 L67 33 M63 35 L67 35 M63 37 L67 37" stroke="#800020" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Industry & Recruiter Portal <span class="coming-soon">(Coming Soon)</span></h3>
+                    <p class="feature-description">A dedicated portal for companies to discover verified student talent through real-time data, leaderboards, and project analytics powered by AI/ML.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Network Section -->
+    <section id="vision" class="network-section">
+        <div class="network-background-animation">
+            <div class="floating-circle circle-net1"></div>
+            <div class="floating-circle circle-net2"></div>
+            <div class="floating-circle circle-net3"></div>
+            <div class="floating-circle circle-net4"></div>
+            <div class="floating-circle burgundy circle-net5"></div>
+            <div class="floating-circle burgundy circle-net6"></div>
+            <div class="floating-circle header-color circle-net7"></div>
+            <div class="floating-circle header-color circle-net8"></div>
+            <div class="floating-circle circle-net9"></div>
+            <div class="floating-circle circle-net10"></div>
+            <div class="floating-circle burgundy circle-net11"></div>
+            <div class="floating-circle header-color circle-net12"></div>
+            <div class="floating-circle circle-net13"></div>
+            <div class="floating-circle burgundy circle-net14"></div>
+        </div>
+        <div class="network-container">
+            <h2 class="network-title">Network</h2>
+            <p class="network-description">"Network" is a next-generation networking platform, built by students for students—connecting peers within and across campuses to unlock collaboration, opportunities, and real relationships.</p>
+            <div class="network-vision">
+                <h3 class="network-vision-title">Our Vision</h3>
+                <p class="network-vision-text">To make meaningful networking accessible for every student, everywhere. We believe that every student, regardless of their background or location, deserves the opportunity to connect, collaborate, and thrive. NETWORK is all about supporting students in three important areas: Intellectual, Social, and Financial growth.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with Statistics -->
+    <footer class="footer">
+        <div class="footer-background-animation">
+            <div class="floating-circle circle-n1"></div>
+            <div class="floating-circle circle-n2"></div>
+            <div class="floating-circle circle-n3"></div>
+            <div class="floating-circle circle-n4"></div>
+            <div class="floating-circle burgundy circle-n5"></div>
+            <div class="floating-circle burgundy circle-n6"></div>
+            <div class="floating-circle header-color circle-n7"></div>
+            <div class="floating-circle header-color circle-n8"></div>
+            <div class="floating-circle circle-n9"></div>
+            <div class="floating-circle circle-n10"></div>
+            <div class="floating-circle burgundy circle-n11"></div>
+            <div class="floating-circle header-color circle-n12"></div>
+            <div class="floating-circle circle-n13"></div>
+            <div class="floating-circle burgundy circle-n14"></div>
+        </div>
+        <div class="footer-content">
+            <div class="stat-item">
+                <div class="stat-number">95%</div>
+                <div class="stat-label">Positive Feedback</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">1,000+</div>
+                <div class="stat-label">Students Interviewed</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">4</div>
+                <div class="stat-label">Campuses Connected at Launch</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">250 Million+</div>
+                <div class="stat-label">Global Students</div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <a href="#" class="privacy-link">Privacy - Terms</a>
+        </div>
+    </footer>
+
+    <!-- Upcoming Events Section -->
+    <section class="upcoming-events-section">
+        <div class="upcoming-events-background-animation">
+            <div class="floating-circle circle-e1"></div>
+            <div class="floating-circle circle-e2"></div>
+            <div class="floating-circle circle-e3"></div>
+            <div class="floating-circle circle-e4"></div>
+            <div class="floating-circle burgundy circle-e5"></div>
+            <div class="floating-circle burgundy circle-e6"></div>
+            <div class="floating-circle header-color circle-e7"></div>
+            <div class="floating-circle header-color circle-e8"></div>
+            <div class="floating-circle circle-e9"></div>
+            <div class="floating-circle circle-e10"></div>
+            <div class="floating-circle burgundy circle-e11"></div>
+            <div class="floating-circle header-color circle-e12"></div>
+            <div class="floating-circle circle-e13"></div>
+            <div class="floating-circle burgundy circle-e14"></div>
+        </div>
+        <div class="upcoming-events-container">
+            <h2 class="upcoming-events-title">Upcoming Events</h2>
+            <div class="event-card">
+                <button class="coming-soon-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C12 2 8 6 8 10C8 12 9 13 10 13C10.5 13 11 12.8 11.5 12.5C12 12.2 12.5 12 13 12C14 12 15 13 15 14C15 15 14 16 13 16C12.5 16 12 15.8 11.5 15.5C11 15.2 10.5 15 10 15C8 15 6 16 6 18C6 20 8 22 10 22C12 22 14 20 14 18C14 17 13.5 16 13 15.5C12.5 15 12 14.5 12 14C12 13.5 12.2 13 12.5 12.5C12.8 12 13 11.5 13 11C13 9 11 7 9 7C8 7 7 7.5 6.5 8C6 8.5 5.5 9 5 9C4 9 3 8 3 7C3 6 3.5 5 4 4.5C4.5 4 5 3.5 6 3C7 2.5 8 2 12 2Z" fill="white"/>
+                    </svg>
+                    COMING SOON
+                </button>
+                <h3 class="event-card-title">NETWORK</h3>
+                <p class="event-card-tagline">The Future of Student Networking</p>
+                <div class="event-details">
+                    <div class="event-detail-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="4" width="18" height="18" rx="2" stroke="white" stroke-width="2"/>
+                            <path d="M16 2V6M8 2V6M3 10H21" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>17 February 2025</span>
+                    </div>
+                    <div class="event-detail-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z" stroke="white" stroke-width="2"/>
+                            <circle cx="12" cy="10" r="3" stroke="white" stroke-width="2"/>
+                        </svg>
+                        <span>BITS Pilani Dubai Campus</span>
+                    </div>
+                </div>
+                <p class="event-revolution-text">Be Part of the Revolution!</p>
+                <button class="event-waitlist-button">Join the Waitlist</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works-section">
+        <div class="how-it-works-background-animation">
+            <div class="floating-circle circle-h1"></div>
+            <div class="floating-circle circle-h2"></div>
+            <div class="floating-circle circle-h3"></div>
+            <div class="floating-circle circle-h4"></div>
+            <div class="floating-circle burgundy circle-h5"></div>
+            <div class="floating-circle burgundy circle-h6"></div>
+            <div class="floating-circle header-color circle-h7"></div>
+            <div class="floating-circle header-color circle-h8"></div>
+            <div class="floating-circle circle-h9"></div>
+            <div class="floating-circle circle-h10"></div>
+            <div class="floating-circle burgundy circle-h11"></div>
+            <div class="floating-circle header-color circle-h12"></div>
+            <div class="floating-circle circle-h13"></div>
+            <div class="floating-circle burgundy circle-h14"></div>
+        </div>
+        <div class="how-it-works-container">
+            <h2 class="how-it-works-title">How It Works</h2>
+            <div class="how-it-works-grid">
+                <div class="how-it-works-card">
+                    <div class="how-it-works-number">1</div>
+                    <h3 class="how-it-works-card-title">Connect</h3>
+                    <p class="how-it-works-card-description">Sign up and create your profile to join the student network.</p>
+                </div>
+                <div class="how-it-works-card">
+                    <div class="how-it-works-number">2</div>
+                    <h3 class="how-it-works-card-title">Collaborate</h3>
+                    <p class="how-it-works-card-description">Find teammates, join groups, and work on projects together.</p>
+                </div>
+                <div class="how-it-works-card">
+                    <div class="how-it-works-number">3</div>
+                    <h3 class="how-it-works-card-title">Create</h3>
+                    <p class="how-it-works-card-description">Showcase your work, discover opportunities, and build your future.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-background-animation">
+            <div class="floating-circle circle-c1"></div>
+            <div class="floating-circle circle-c2"></div>
+            <div class="floating-circle circle-c3"></div>
+            <div class="floating-circle circle-c4"></div>
+            <div class="floating-circle burgundy circle-c5"></div>
+            <div class="floating-circle burgundy circle-c6"></div>
+            <div class="floating-circle header-color circle-c7"></div>
+            <div class="floating-circle header-color circle-c8"></div>
+            <div class="floating-circle circle-c9"></div>
+            <div class="floating-circle circle-c10"></div>
+            <div class="floating-circle burgundy circle-c11"></div>
+            <div class="floating-circle header-color circle-c12"></div>
+            <div class="floating-circle circle-c13"></div>
+            <div class="floating-circle burgundy circle-c14"></div>
+        </div>
+        <div class="contact-container">
+            <div class="contact-sections-wrapper">
+                <!-- Ready to Join Section -->
+                <div class="ready-to-join-section">
+                    <h2 class="ready-to-join-title">Ready to Join the Network?</h2>
+                    <p class="ready-to-join-description">Start connecting, collaborating, and creating opportunities today.</p>
+                    <form id="signUpForm" class="sign-up-form">
+                        <div class="sign-up-form-group">
+                            <input 
+                                type="email" 
+                                id="signUpEmail" 
+                                class="sign-up-email-input" 
+                                placeholder="your.email@example.com" 
+                                required
+                                autocomplete="email"
+                            >
+                            <button type="submit" class="sign-up-submit-button">
+                                <span class="sign-up-button-text">Sign Up Now</span>
+                                <span class="sign-up-button-loader" style="display: none;">⏳</span>
+                            </button>
+                        </div>
+                        <div class="sign-up-form-message" id="signUpFormMessage"></div>
+                    </form>
+                </div>
+
+                <!-- Become a Partner Section -->
+                <div class="become-partner-section">
+                    <h2 class="become-partner-title">Become a Partner</h2>
+                    <p class="become-partner-description">Join us as a partner and be part of NETWORK's mission to connect students across campuses. Help us build the future of student networking together.</p>
+                    <form id="partnerForm" class="partner-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="orgName">Organization Name:</label>
+                                <input type="text" id="orgName" name="orgName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactPerson">Contact Person:</label>
+                                <input type="text" id="contactPerson" name="contactPerson" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="partnerEmail">Email:</label>
+                                <input type="email" id="partnerEmail" name="partnerEmail" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="partnerPhone">Phone:</label>
+                                <input type="tel" id="partnerPhone" name="partnerPhone" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="partner-submit-button">Submit</button>
+                        <div class="form-message" id="partnerFormMessage"></div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Contact Info Section -->
+            <div class="contact-info-section">
+                <h3 class="contact-info-title">Contact Info</h3>
+                <div class="contact-info-item">
+                    <span class="contact-icon">📧</span>
+                    <span class="contact-text">Email: <a href="mailto:network.app1410@gmail.com" class="contact-link">network.app1410@gmail.com</a></span>
+                </div>
+                <div class="contact-info-item">
+                    <span class="contact-icon">📍</span>
+                    <span class="contact-text">Locations: India & Dubai</span>
+                </div>
+                <div class="contact-info-item">
+                    <span class="contact-icon">📷</span>
+                    <span class="contact-text">
+                        <a href="https://www.instagram.com/networkbitspilani?igsh=MTBjYTgwa2g3ZW1nOQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="contact-link">Instagram</a>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-copyright">
+            <p>© 2025 NETWORK. All rights reserved. | Built by students, for students.</p>
+        </div>
+        <div class="watermark">
+            <p>Made by Shreeya Gupta</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
